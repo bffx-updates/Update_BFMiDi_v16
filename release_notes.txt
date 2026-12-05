@@ -1,0 +1,12 @@
+v16.4 — Novidades
+• TIMER NO STOMP: cada gesto do STOMP (toque, segurar, pisar de novo)
+  ganhou a opção TIMER no card de opções. Ligado, o efeito volta sozinho
+  para DESLIGADO depois do tempo escolhido (250 ms, 500 ms, 1 s, 2 s ou
+  3 s), mandando o MIDI de desligar como se você tivesse pisado de novo.
+• CC DE REPOUSO NO EXP: o pedal de expressão pode mandar um CC quando fica
+  parado no calcanhar e outro quando volta a se mexer (ideal para ligar e
+  desligar o wah sozinho). Ajuste o canal, o CC, os dois valores e o tempo
+  parado no card EXPRESSÃO EXTERNA.
+• CORREÇÃO NO RESTAURAR: depois de restaurar um backup, o editor mostrava
+  em alguns footswitches o modo e os valores antigos. Agora ele relê os
+  presets na hora.

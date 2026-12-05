@@ -1,0 +1,146 @@
+{
+  "version": "16.4",
+  "generated": "2026-12-05T00:56:53.601Z",
+  "fw": {
+    "s3": {
+      "version": "16.4",
+      "file": "bin_S3/firmware.bin",
+      "size": 2297264,
+      "sha256": "530a2fe0489e9c8698134bdcb6f5e22f4023d67757edaa2c6a497e7a10612442",
+      "built": "2026-12-05T00:55:48.464Z",
+      "flash": [
+        {
+          "file": "bin_S3/bootloader.bin",
+          "address": 0,
+          "size": 20224,
+          "sha256": "f787234bd8729d136a2dec3f2f1d481d7bde9b153e1c81c80b61fa431496f9f8"
+        },
+        {
+          "file": "bin_S3/partitions.bin",
+          "address": 32768,
+          "size": 3072,
+          "sha256": "121d99567600bfb4e6b0f57f779838a4d77f2357a7ece5fd0288b04f2b9501ab"
+        },
+        {
+          "file": "bin_S3/firmware.bin",
+          "address": 65536,
+          "size": 2297264,
+          "sha256": "530a2fe0489e9c8698134bdcb6f5e22f4023d67757edaa2c6a497e7a10612442"
+        },
+        {
+          "file": "bin_S3/otadata.bin",
+          "address": 7405568,
+          "size": 8192,
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+        },
+        {
+          "file": "bin_S3/littlefs.bin",
+          "address": 7471104,
+          "size": 5242880,
+          "sha256": "519cdef12e8b68540d2bc863ca6e46d02170e7e5c2ec8465a4955c433769a816"
+        }
+      ],
+      "notes": "v16.4 — Novidades\n• TIMER NO STOMP: cada gesto do STOMP (toque, segurar, pisar de novo)\n  ganhou a opção TIMER no card de opções. Ligado, o efeito volta sozinho\n  para DESLIGADO depois do tempo escolhido (250 ms, 500 ms, 1 s, 2 s ou\n  3 s), mandando o MIDI de desligar como se você tivesse pisado de novo.\n• CC DE REPOUSO NO EXP: o pedal de expressão pode mandar um CC quando fica\n  parado no calcanhar e outro quando volta a se mexer (ideal para ligar e\n  desligar o wah sozinho). Ajuste o canal, o CC, os dois valores e o tempo\n  parado no card EXPRESSÃO EXTERNA.\n• CORREÇÃO NO RESTAURAR: depois de restaurar um backup, o editor mostrava\n  em alguns footswitches o modo e os valores antigos. Agora ele relê os\n  presets na hora."
+    },
+    "s2": {
+      "version": "16.4",
+      "file": "bin_S2/firmware.bin",
+      "size": 2251264,
+      "sha256": "5f336f680b537d42046b1c3bee15cc6b2fb7f5daf8c7e29513f3794422223b8d",
+      "built": "2026-12-05T00:55:47.831Z",
+      "flash": [
+        {
+          "file": "bin_S2/bootloader.bin",
+          "address": 4096,
+          "size": 21152,
+          "sha256": "c1380fefabb16e539f405dc34b0b1a7ad1d3b1f53029010b2cbfa3714d0b9883"
+        },
+        {
+          "file": "bin_S2/partitions.bin",
+          "address": 32768,
+          "size": 3072,
+          "sha256": "d9a882d96e959148c5f5132b954ed72d634be081dcac3a59e687f9cc4727d93b"
+        },
+        {
+          "file": "bin_S2/firmware.bin",
+          "address": 65536,
+          "size": 2251264,
+          "sha256": "5f336f680b537d42046b1c3bee15cc6b2fb7f5daf8c7e29513f3794422223b8d"
+        },
+        {
+          "file": "bin_S2/littlefs.bin",
+          "address": 2621440,
+          "size": 1572864,
+          "sha256": "6d4ddf8b5a88f30a45dfeea24ae3cddcd95cb66f12d6c7850723564b0c306504"
+        }
+      ],
+      "notes": "v16.4 — Novidades\n• TIMER NO STOMP: cada gesto do STOMP (toque, segurar, pisar de novo)\n  ganhou a opção TIMER no card de opções. Ligado, o efeito volta sozinho\n  para DESLIGADO depois do tempo escolhido (250 ms, 500 ms, 1 s, 2 s ou\n  3 s), mandando o MIDI de desligar como se você tivesse pisado de novo.\n• CC DE REPOUSO NO EXP: o pedal de expressão pode mandar um CC quando fica\n  parado no calcanhar e outro quando volta a se mexer (ideal para ligar e\n  desligar o wah sozinho). Ajuste o canal, o CC, os dois valores e o tempo\n  parado no card EXPRESSÃO EXTERNA.\n• CORREÇÃO NO RESTAURAR: depois de restaurar um backup, o editor mostrava\n  em alguns footswitches o modo e os valores antigos. Agora ele relê os\n  presets na hora."
+    }
+  },
+  "webapp": {
+    "version": "16.4",
+    "build": "16.4+87ac6aa117f5",
+    "files": [
+      {
+        "path": "/app.css.gz",
+        "url": "data/app.css.gz",
+        "size": 122484,
+        "sha256": "cbaf07d5a22eb31d9abea231efbc03684cde3f07c5d4b00a748ccb646e596791"
+      },
+      {
+        "path": "/app.js.gz",
+        "url": "data/app.js.gz",
+        "size": 475278,
+        "sha256": "9a1d304a0331815e9a56254efc909699f504eed35d1e5da210606f277471c997"
+      },
+      {
+        "path": "/icons/app-192.png",
+        "url": "data/icons/app-192.png",
+        "size": 19440,
+        "sha256": "6cbb4bbe2f498ee5107de4549925845cb82ce98c0d648b518fbade9a40060642"
+      },
+      {
+        "path": "/icons/app.svg",
+        "url": "data/icons/app.svg",
+        "size": 913,
+        "sha256": "30e927e92ed32ae273c2435c6ae262461960661bda0ce28ca5d33a79ffe2ce5f"
+      },
+      {
+        "path": "/icons/sw-modes/sw-mode-banner.jpg",
+        "url": "data/icons/sw-modes/sw-mode-banner.jpg",
+        "size": 32280,
+        "sha256": "0a9fa9974f6271f139237f9cfcd726475dd68bec67614d4bd5c7a52db2734f24"
+      },
+      {
+        "path": "/icons/sw-sheet.png",
+        "url": "data/icons/sw-sheet.png",
+        "size": 87202,
+        "sha256": "9c378a71be791804bac6b5ac5f9d2df2ebf495ea066095f50f440180cea9b1ac"
+      },
+      {
+        "path": "/index.html",
+        "url": "data/index.html",
+        "size": 1940,
+        "sha256": "fa17435ebd7b78b7b611c7a6630efd96fd8864fe60bbdc00a666134d118a5ce8"
+      },
+      {
+        "path": "/manifest.webmanifest",
+        "url": "data/manifest.webmanifest",
+        "size": 824,
+        "sha256": "2798fc6bdf65605ff9fc422a2b03f2b9dfe7c07c709d9ae080af3ac1a70f921c"
+      },
+      {
+        "path": "/sw.js",
+        "url": "data/sw.js",
+        "size": 3557,
+        "sha256": "5e597ea594a11438ef92d59537b24c6ce084ff50999828ff2ac4fd984910b132"
+      },
+      {
+        "path": "/webapp_version.txt",
+        "url": "data/webapp_version.txt",
+        "size": 17,
+        "sha256": "4c35784f664f07bfd1ce81ba6eecaf9d0dd80a81690e19a6620025bbc837e07d"
+      }
+    ]
+  }
+}
