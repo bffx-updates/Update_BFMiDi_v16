@@ -1,0 +1,146 @@
+{
+  "version": "16.5",
+  "generated": "2026-12-07T16:27:31.580Z",
+  "fw": {
+    "s3": {
+      "version": "16.5",
+      "file": "bin_S3/firmware.bin",
+      "size": 2297840,
+      "sha256": "afcb3dbeb0cde0c3bd4e5b4335e0e7a2642095a9279a6692f9ca5ab346dc635a",
+      "built": "2026-12-07T16:25:35.540Z",
+      "flash": [
+        {
+          "file": "bin_S3/bootloader.bin",
+          "address": 0,
+          "size": 20224,
+          "sha256": "547e46be4ccb993befd1f846d23866aa262be7e1eb53c1a818cf8adf8ed4823c"
+        },
+        {
+          "file": "bin_S3/partitions.bin",
+          "address": 32768,
+          "size": 3072,
+          "sha256": "121d99567600bfb4e6b0f57f779838a4d77f2357a7ece5fd0288b04f2b9501ab"
+        },
+        {
+          "file": "bin_S3/firmware.bin",
+          "address": 65536,
+          "size": 2297840,
+          "sha256": "afcb3dbeb0cde0c3bd4e5b4335e0e7a2642095a9279a6692f9ca5ab346dc635a"
+        },
+        {
+          "file": "bin_S3/otadata.bin",
+          "address": 7405568,
+          "size": 8192,
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+        },
+        {
+          "file": "bin_S3/littlefs.bin",
+          "address": 7471104,
+          "size": 5242880,
+          "sha256": "80487cdbc68e7dc8e6a26f8ca4eeeacb62f1a2a1d0eb4011c9c296d02aae9716"
+        }
+      ],
+      "notes": "v16.5 — Novidades\n• RAMP COM LIGAR EFEITO: o modo RAMP ganhou o card LIGAR EFEITO. Escolha\n  o CC e o canal do efeito: antes da rampa subir a controladora manda o\n  valor de ligar (127), e desliga no momento escolhido — no fim da subida\n  ou no fim da descida. Voltar ao mínimo e parar o LOOP também desligam.\n  Vale nos footswitches FS1 a FS6, no FS GLOBAL e nos footswitches externos."
+    },
+    "s2": {
+      "version": "16.5",
+      "file": "bin_S2/firmware.bin",
+      "size": 2251728,
+      "sha256": "12b5c3235a2c7b4aed93895a2fad9d0ef4732e3fbf51a6160f4c8fde600c9c2b",
+      "built": "2026-12-07T16:25:31.803Z",
+      "flash": [
+        {
+          "file": "bin_S2/bootloader.bin",
+          "address": 4096,
+          "size": 21152,
+          "sha256": "91721732966e4ea63ecdb053c4394de2c2e6a6ae7831b7aea1892b065d1f8e22"
+        },
+        {
+          "file": "bin_S2/partitions.bin",
+          "address": 32768,
+          "size": 3072,
+          "sha256": "d9a882d96e959148c5f5132b954ed72d634be081dcac3a59e687f9cc4727d93b"
+        },
+        {
+          "file": "bin_S2/firmware.bin",
+          "address": 65536,
+          "size": 2251728,
+          "sha256": "12b5c3235a2c7b4aed93895a2fad9d0ef4732e3fbf51a6160f4c8fde600c9c2b"
+        },
+        {
+          "file": "bin_S2/littlefs.bin",
+          "address": 2621440,
+          "size": 1572864,
+          "sha256": "cdf713a94cf4c7652db85405abc6e63cd360ef92d4949ffe8e6bfd6218033e48"
+        }
+      ],
+      "notes": "v16.5 — Novidades\n• RAMP COM LIGAR EFEITO: o modo RAMP ganhou o card LIGAR EFEITO. Escolha\n  o CC e o canal do efeito: antes da rampa subir a controladora manda o\n  valor de ligar (127), e desliga no momento escolhido — no fim da subida\n  ou no fim da descida. Voltar ao mínimo e parar o LOOP também desligam.\n  Vale nos footswitches FS1 a FS6, no FS GLOBAL e nos footswitches externos."
+    }
+  },
+  "webapp": {
+    "version": "16.5",
+    "build": "16.5+c6c6ab4901ec",
+    "files": [
+      {
+        "path": "/app.css.gz",
+        "url": "data/app.css.gz",
+        "size": 122358,
+        "sha256": "a18148700cedf94652ae03789a2fe4e8b66b7f0e9e7d3bcb30c7081efe57e893"
+      },
+      {
+        "path": "/app.js.gz",
+        "url": "data/app.js.gz",
+        "size": 473494,
+        "sha256": "d4ef9a8c2a1d6f08fe4ba0967521747113257d776fab63075a5e6c9a7f5cf74c"
+      },
+      {
+        "path": "/icons/app-192.png",
+        "url": "data/icons/app-192.png",
+        "size": 19440,
+        "sha256": "6cbb4bbe2f498ee5107de4549925845cb82ce98c0d648b518fbade9a40060642"
+      },
+      {
+        "path": "/icons/app.svg",
+        "url": "data/icons/app.svg",
+        "size": 913,
+        "sha256": "30e927e92ed32ae273c2435c6ae262461960661bda0ce28ca5d33a79ffe2ce5f"
+      },
+      {
+        "path": "/icons/sw-modes/sw-mode-banner.jpg",
+        "url": "data/icons/sw-modes/sw-mode-banner.jpg",
+        "size": 32280,
+        "sha256": "0a9fa9974f6271f139237f9cfcd726475dd68bec67614d4bd5c7a52db2734f24"
+      },
+      {
+        "path": "/icons/sw-sheet.png",
+        "url": "data/icons/sw-sheet.png",
+        "size": 87060,
+        "sha256": "754389f1d549eaf3d375ebba60cd58fdf0bc316179417f2597ee8e5f87ef33ea"
+      },
+      {
+        "path": "/index.html",
+        "url": "data/index.html",
+        "size": 1940,
+        "sha256": "983c3ef982d89ed2b82dc32acd1ca02b9b778662f07fbd2455dad9750e7df04a"
+      },
+      {
+        "path": "/manifest.webmanifest",
+        "url": "data/manifest.webmanifest",
+        "size": 824,
+        "sha256": "2798fc6bdf65605ff9fc422a2b03f2b9dfe7c07c709d9ae080af3ac1a70f921c"
+      },
+      {
+        "path": "/sw.js",
+        "url": "data/sw.js",
+        "size": 3557,
+        "sha256": "b5144f7e3bf785ae9ca192034ad733ab1b2ceccd269020e67b582d89f938c2fd"
+      },
+      {
+        "path": "/webapp_version.txt",
+        "url": "data/webapp_version.txt",
+        "size": 17,
+        "sha256": "37bfbcef9630442f92dbb7c43c6a3fdb90f1a9f7af094515cea010e230a17de2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+v16.5 — Novidades
+• RAMP COM LIGAR EFEITO: o modo RAMP ganhou o card LIGAR EFEITO. Escolha
+  o CC e o canal do efeito: antes da rampa subir a controladora manda o
+  valor de ligar (127), e desliga no momento escolhido — no fim da subida
+  ou no fim da descida. Voltar ao mínimo e parar o LOOP também desligam.
+  Vale nos footswitches FS1 a FS6, no FS GLOBAL e nos footswitches externos.
