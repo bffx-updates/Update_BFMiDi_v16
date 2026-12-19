@@ -1,0 +1,11 @@
+v16.10 — Novidades
+• EDITOR DE PRESET do BOSS GT-1000 / GT-1000CORE: com o pedal ligado na
+  porta USB HOST, o atalho GT-1000 aparece na tela inicial do app. Escolha
+  um dos 31 blocos (compressor, distorções, preamps, EQs, FX 1 a 3, delays,
+  reverb, pedal, divisores, caixas, master) e mexa nos controles: o som
+  muda na hora. Para guardar o patch, use o WRITE do próprio GT. Precisa
+  do USB HOST 4.14. É a primeira versão deste editor: se algum valor não
+  bater com o visor do pedal, avise o suporte.
+• GT-1000: na lista de comandos do footswitch, mais valores aparecem com
+  o texto do aparelho, como o tipo de caixa, o BPM e as figuras de tempo.
+• USB HOST 4.14: conversa com o BOSS GT-1000 para o editor de preset.

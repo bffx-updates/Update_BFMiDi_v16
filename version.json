@@ -1,0 +1,146 @@
+{
+  "version": "16.10",
+  "generated": "2026-12-19T17:43:31.935Z",
+  "fw": {
+    "s3": {
+      "version": "16.10",
+      "file": "bin_S3/firmware.bin",
+      "size": 2318848,
+      "sha256": "72711b5492820311b342a61428d41085c24e76d400f21d2cf8702eb7bdf6c2ff",
+      "built": "2026-12-19T17:42:10.009Z",
+      "flash": [
+        {
+          "file": "bin_S3/bootloader.bin",
+          "address": 0,
+          "size": 20224,
+          "sha256": "547e46be4ccb993befd1f846d23866aa262be7e1eb53c1a818cf8adf8ed4823c"
+        },
+        {
+          "file": "bin_S3/partitions.bin",
+          "address": 32768,
+          "size": 3072,
+          "sha256": "121d99567600bfb4e6b0f57f779838a4d77f2357a7ece5fd0288b04f2b9501ab"
+        },
+        {
+          "file": "bin_S3/firmware.bin",
+          "address": 65536,
+          "size": 2318848,
+          "sha256": "72711b5492820311b342a61428d41085c24e76d400f21d2cf8702eb7bdf6c2ff"
+        },
+        {
+          "file": "bin_S3/otadata.bin",
+          "address": 7405568,
+          "size": 8192,
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+        },
+        {
+          "file": "bin_S3/littlefs.bin",
+          "address": 7471104,
+          "size": 5242880,
+          "sha256": "3f704ecd919c56fc05bc8de61ee53c46f37f3df19d1f2a96f47b9d457a839b27"
+        }
+      ],
+      "notes": "v16.10 — Novidades\n• EDITOR DE PRESET do BOSS GT-1000 / GT-1000CORE: com o pedal ligado na\n  porta USB HOST, o atalho GT-1000 aparece na tela inicial do app. Escolha\n  um dos 31 blocos (compressor, distorções, preamps, EQs, FX 1 a 3, delays,\n  reverb, pedal, divisores, caixas, master) e mexa nos controles: o som\n  muda na hora. Para guardar o patch, use o WRITE do próprio GT. Precisa\n  do USB HOST 4.14. É a primeira versão deste editor: se algum valor não\n  bater com o visor do pedal, avise o suporte.\n• GT-1000: na lista de comandos do footswitch, mais valores aparecem com\n  o texto do aparelho, como o tipo de caixa, o BPM e as figuras de tempo.\n• USB HOST 4.14: conversa com o BOSS GT-1000 para o editor de preset."
+    },
+    "s2": {
+      "version": "16.10",
+      "file": "bin_S2/firmware.bin",
+      "size": 2272800,
+      "sha256": "cfb622714aef59d5a84863d2acc4a2fb3b7893d76c52cc7b792be938f011cf33",
+      "built": "2026-12-19T17:42:08.138Z",
+      "flash": [
+        {
+          "file": "bin_S2/bootloader.bin",
+          "address": 4096,
+          "size": 21152,
+          "sha256": "91721732966e4ea63ecdb053c4394de2c2e6a6ae7831b7aea1892b065d1f8e22"
+        },
+        {
+          "file": "bin_S2/partitions.bin",
+          "address": 32768,
+          "size": 3072,
+          "sha256": "d9a882d96e959148c5f5132b954ed72d634be081dcac3a59e687f9cc4727d93b"
+        },
+        {
+          "file": "bin_S2/firmware.bin",
+          "address": 65536,
+          "size": 2272800,
+          "sha256": "cfb622714aef59d5a84863d2acc4a2fb3b7893d76c52cc7b792be938f011cf33"
+        },
+        {
+          "file": "bin_S2/littlefs.bin",
+          "address": 2621440,
+          "size": 1572864,
+          "sha256": "1e75e220c986df68141889792a9dc7021dead40e6cb026acb7ea5bd1c48fe690"
+        }
+      ],
+      "notes": "v16.10 — Novidades\n• EDITOR DE PRESET do BOSS GT-1000 / GT-1000CORE: com o pedal ligado na\n  porta USB HOST, o atalho GT-1000 aparece na tela inicial do app. Escolha\n  um dos 31 blocos (compressor, distorções, preamps, EQs, FX 1 a 3, delays,\n  reverb, pedal, divisores, caixas, master) e mexa nos controles: o som\n  muda na hora. Para guardar o patch, use o WRITE do próprio GT. Precisa\n  do USB HOST 4.14. É a primeira versão deste editor: se algum valor não\n  bater com o visor do pedal, avise o suporte.\n• GT-1000: na lista de comandos do footswitch, mais valores aparecem com\n  o texto do aparelho, como o tipo de caixa, o BPM e as figuras de tempo.\n• USB HOST 4.14: conversa com o BOSS GT-1000 para o editor de preset."
+    }
+  },
+  "webapp": {
+    "version": "16.10",
+    "build": "16.10+8cf2bb5d6041",
+    "files": [
+      {
+        "path": "/app.css.gz",
+        "url": "data/app.css.gz",
+        "size": 117975,
+        "sha256": "a0aa1732d34a245ae444ea89cff7459a88c7d41a1dabd1452fa5081ecd644ab1"
+      },
+      {
+        "path": "/app.js.gz",
+        "url": "data/app.js.gz",
+        "size": 433193,
+        "sha256": "edd72ea75695601953357f8fcf8bbec2d372a3e7ec87f8e833fee4edf1daaa72"
+      },
+      {
+        "path": "/icons/app-192.png",
+        "url": "data/icons/app-192.png",
+        "size": 19440,
+        "sha256": "6cbb4bbe2f498ee5107de4549925845cb82ce98c0d648b518fbade9a40060642"
+      },
+      {
+        "path": "/icons/app.svg",
+        "url": "data/icons/app.svg",
+        "size": 913,
+        "sha256": "30e927e92ed32ae273c2435c6ae262461960661bda0ce28ca5d33a79ffe2ce5f"
+      },
+      {
+        "path": "/icons/sw-modes/sw-mode-banner.jpg",
+        "url": "data/icons/sw-modes/sw-mode-banner.jpg",
+        "size": 32280,
+        "sha256": "0a9fa9974f6271f139237f9cfcd726475dd68bec67614d4bd5c7a52db2734f24"
+      },
+      {
+        "path": "/icons/sw-sheet.png",
+        "url": "data/icons/sw-sheet.png",
+        "size": 87060,
+        "sha256": "754389f1d549eaf3d375ebba60cd58fdf0bc316179417f2597ee8e5f87ef33ea"
+      },
+      {
+        "path": "/index.html",
+        "url": "data/index.html",
+        "size": 1940,
+        "sha256": "aa58b7ea833ee6cf80ebdfc6d05021954f40fd8a2378085ae551108fe91bff2b"
+      },
+      {
+        "path": "/manifest.webmanifest",
+        "url": "data/manifest.webmanifest",
+        "size": 824,
+        "sha256": "2798fc6bdf65605ff9fc422a2b03f2b9dfe7c07c709d9ae080af3ac1a70f921c"
+      },
+      {
+        "path": "/sw.js",
+        "url": "data/sw.js",
+        "size": 3557,
+        "sha256": "69a9d72b992da8a3588d0e39d518cf8407b9b8c777a26288ab382bf1c7bdd4c0"
+      },
+      {
+        "path": "/webapp_version.txt",
+        "url": "data/webapp_version.txt",
+        "size": 18,
+        "sha256": "311f16b971d8af98e854c4ca0d3532f8a70f918ff2c19be34786ae4ebf1c4b52"
+      }
+    ]
+  }
+}
